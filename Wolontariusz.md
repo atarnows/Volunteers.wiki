@@ -9,7 +9,7 @@ Comment: This isn't real project. It is simple application reading data from dif
 
 ## Aplikacja dla szkół 
 Aplikacja desktopowa, która umożliwia szkole uzyskanie informacji na temat przepracowanych przez uczniów godzin
-Zrobione:
+#### Zrobione:
 * raz dziennie łączy się do systemu rejestracji i pobiera dane o zarejestrowanych uczniach
 * raz na miesiąc pobiera informację o przepracowanych przez uczniów godzinach w ramach wolontariatu
 * wyświetla zarejestrowanych uczniów z danej szkoły
