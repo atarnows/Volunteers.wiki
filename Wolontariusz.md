@@ -1,7 +1,9 @@
+Comment: This isn't real project. It is simple application reading data from different sources and displaying it using dataGridView (WinForms). Application was created as a part of training "Team programming".  
 ## Ogólny opis projektu
-###Projekt powstał, aby zachęcić uczniów szkół ponadpodstawowych do wolontariatu
+### Projekt powstał, aby zachęcić uczniów szkół ponadpodstawowych do wolontariatu
 ### Założenia:
 - umożliwić szkołom kontakt z lokalnymi organizacjami wolontariackimi
+- umozliwić uczniom 
 - każdy chętny uczeń może się zarejestrować, dostaje identyfikator
 - raz w miesiącu każda organizacja wysyła informacje o godzinach przepracowanych przez uczniów w ramach wolontariatu
 
