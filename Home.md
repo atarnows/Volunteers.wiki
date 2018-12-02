@@ -6,11 +6,11 @@
 
 ### Oprogramowanie dla szkoły
 Aplikacja desktopowa, która umożliwia szkole uzyskanie informacji na temat przepracowanych prze uczniów godzin
-**- raz dziennie łączy się do systemu rejestracji i pobiera dane o zarejestrowanych uczniach**
-**- raz na miesiąc pobiera informację o przepracowanych prze uczniów godzinach w ramach wolontariatu**
-**- wyświetla zarejestrowanych uczniów z danej szkoły**
-- wyświetla informacje o przepracowanych godzinach z ostatnich 3 miesięcy dla poszczególnych uczniów
-- wyświetla informacje o przepracowanych godzinach z ostatnich 3 miesięcy dla poszczególnych klas
+- raz dziennie łączy się do systemu rejestracji i pobiera dane o zarejestrowanych uczniach
+- raz na miesiąc pobiera informację o przepracowanych prze uczniów godzinach w ramach wolontariatu
+- wyświetla zarejestrowanych uczniów z danej szkoły
+- _ wyświetla informacje o przepracowanych godzinach z ostatnich 3 miesięcy dla poszczególnych uczniów_
+- _ wyświetla informacje o przepracowanych godzinach z ostatnich 3 miesięcy dla poszczególnych klas_
 
  
 
