@@ -13,9 +13,9 @@ Aplikacja desktopowa, która umożliwia szkole uzyskanie informacji na temat prz
 * raz dziennie łączy się do systemu rejestracji i pobiera dane o zarejestrowanych uczniach
 * raz na miesiąc pobiera informację o przepracowanych przez uczniów godzinach w ramach wolontariatu
 * wyświetla zarejestrowanych uczniów z danej szkoły
-Brakuje:
-* _wyświetla informacje o przepracowanych godzinach z ostatnich 3 miesięcy dla poszczególnych uczniów_
-* _wyświetla informacje o przepracowanych godzinach z ostatnich 3 miesięcy dla poszczególnych klas_
+### Brakuje:
+* _wyświetla informacje o przepracowanych godzinach w ostatnim semestrze dla poszczególnych uczniów_
+* _wyświetla informacje o przepracowanych godzinach w ostatnim semestrze dla poszczególnych klas_
 * _wyświetla listę organizacji które przystąpiły do projektu_
 
  
