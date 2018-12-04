@@ -3,7 +3,7 @@ Comment: This isn't real project. It is simple desktop application that displays
 
 ## Background
 ### Powstał pomysł, aby zachęcić uczniów szkół ponadpodstawowych do wolontariatu. Szkoły nawiązują kontakt z lokalnymi organizacjami
-##Założenia: 
+## Założenia: 
 - umożliwić uczniom i szkołom łatwą rejestrację i szybki kontakt z lokalnymi organizacjami
 - każdy zarejestrowny uczeń, dostaje identyfikator
 - raz w miesiącu każda organizacja wysyła informacje o godzinach przepracowanych przez uczniów w ramach wolontariatu
