@@ -9,7 +9,7 @@ Comment: This isn't real project. It is simple desktop application that displays
 - raz w miesiącu każda organizacja wysyła informacje o godzinach przepracowanych przez uczniów w ramach wolontariatu
 
 ## Nasza firma ma napisać oprogramowanie dla szkół, która:
-#### Zrobione:
+### Zrobione:
 * raz dziennie łączy się do systemu rejestracji i pobiera dane o zarejestrowanych uczniach
 * raz na miesiąc pobiera informację o przepracowanych przez uczniów godzinach w ramach wolontariatu
 * wyświetla zarejestrowanych uczniów z danej szkoły
