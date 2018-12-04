@@ -1,5 +1,5 @@
 Welcome to the Volunteers wiki!
-Comment: This isn't real project. It is simple application reading data from different sources and displaying it using dataGridView (WinForms). Application was created as a part of training "Team programming".  
+Comment: This isn't real project. It is simple desktop application that displays data reded from xml, csv on dataGridView (WinForms). Application was created as a part of training "Team programming".  
 
 ## Ogólny opis projektu
 ### Projekt powstał, aby zachęcić uczniów szkół ponadpodstawowych do wolontariatu
