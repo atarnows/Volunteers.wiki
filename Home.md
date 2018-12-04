@@ -1,5 +1,5 @@
 Welcome to the Volunteers wiki!
-Comment: This isn't real project. It is simple desktop application that displays data reded from xml, csv on dataGridView (WinForms). Application was created as a part of training "Team programming".  
+Comment: This isn't real project. It is simple desktop application that displays data readed from xml, csv on dataGridView (WinForms). Application was created as a part of training "Team programming".  
 
 ## Background
 ### Powstał pomysł, aby zachęcić uczniów szkół ponadpodstawowych do wolontariatu. Szkoły nawiązują kontakt z lokalnymi organizacjami
@@ -8,7 +8,7 @@ Comment: This isn't real project. It is simple desktop application that displays
 - każdy zarejestrowny uczeń, dostaje identyfikator
 - raz w miesiącu każda organizacja wysyła informacje o godzinach przepracowanych przez uczniów w ramach wolontariatu
 
-### Nasza firma ma napisać oprogramowanie dla szkół, która:
+### Nasza firma ma napisać oprogramowanie dla szkół, które:
 ### Zrobione:
 * raz dziennie łączy się do systemu rejestracji i pobiera dane o zarejestrowanych uczniach
 * raz na miesiąc pobiera informację o przepracowanych przez uczniów godzinach w ramach wolontariatu
