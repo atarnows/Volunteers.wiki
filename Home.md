@@ -1,7 +1,7 @@
 Welcome to the Volunteers wiki!
 Comment: This isn't real project. It is simple desktop application that displays data readed from xml, csv on dataGridView (WinForms). Application was created as a part of training "Team programming".  
 
-## Porjekt Wolontariusz
+## Projekt Wolontariusz
 ### Pomysł, aby zachęcić uczniów szkół ponadpodstawowych do wolontariatu. Szkoły nawiązują kontakt z lokalnymi organizacjami
 ## Założenia: 
 - umożliwić uczniom i szkołom łatwą rejestrację i szybki kontakt z lokalnymi organizacjami
