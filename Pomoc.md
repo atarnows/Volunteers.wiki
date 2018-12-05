@@ -1,8 +1,7 @@
 Git commands:
 
 git config --global http.proxy http://172.25.139.9:82
-
-git clone http://github.com/atarnows/Volunteers.git  to clone repo on your local computer
+git clone http://github.com/atarnows/Volunteers.git 
 
 Linki:
 * https://docs.microsoft.com/pl-pl/dotnet/api/system.datetime.tostring?view=netframework-4.7.2
