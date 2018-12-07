@@ -1,6 +1,5 @@
 Git commands:
 
-* git config --global http.proxy http://172.25.139.9:82
 * git clone http://github.com/atarnows/Volunteers.git 
 
 Linki:
